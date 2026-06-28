@@ -33,8 +33,12 @@ function cursor(){
             duration:1
         })
     })
+   
 }
-cursor()
+ if(window.innerWidth>768){
+        
+     cursor()
+    }
 
 
 
@@ -76,7 +80,7 @@ const tl = gsap.timeline({
         start: "top top",
         end: "+=1500",
         scrub: 1.5,
-        pin: window.innerWidth > 768,
+        pin: true,
     }
 });
 
